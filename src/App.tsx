@@ -1,7 +1,8 @@
 import "./App.css";
+import { usePointerEffects } from "./hooks/usePointerEffects";
+import { useScrollReveals } from "./hooks/useScrollReveals";
 import { useEffect, useState } from "react";
 import { Routes, Route } from "react-router-dom";
-import { NavbarComponent } from "./component/layout/NavbarComponent";
 import Footer from "./component/layout/Footer";
 import { Helmet } from "react-helmet";
 import Homepage from "./pages/Homepage";
@@ -10,6 +11,8 @@ import { BsSun } from "react-icons/bs";
 import { BsFillMoonFill } from "react-icons/bs";
 
 function App() {
+  usePointerEffects();
+  useScrollReveals();
   const [theme, setTheme] = useState(() => {
     const storedTheme = localStorage.getItem("theme");
     return storedTheme === "dark" ? "dark" : "light";
@@ -43,7 +46,7 @@ function App() {
         <link rel="canonical" href="https://abakadapaul.netlify.app/" />
       </Helmet>
       <div
-        className={`fixed right-0 top-1/2 z-50 duration-100 dark:bg-slate-700 border-2  rounded-l-xl  ${
+        className={`fixed right-0 top-1/2 z-[90] duration-100 dark:bg-slate-700 border-2  rounded-l-xl  ${
           theme === "light" ? "bg-gray-100" : "bg-gray-800"
         }`}
       >
@@ -56,7 +59,13 @@ function App() {
           {theme === "light" ? <BsSun /> : <BsFillMoonFill />}
         </button>
       </div>
-      <NavbarComponent />
+      <div id="cursor-glow" aria-hidden="true" className="cursor-glow" />
+      <div id="cursor-reticle" aria-hidden="true" className="cursor-reticle" />
+      <aside className="mission-hud" aria-label="Player status">
+        <div className="hud-player"><span>PLAYER</span><strong>PAUL_ABAKADA</strong></div>
+        <div className="hud-xp"><span>LVL 04</span><div><i /></div><b>XP 4200</b></div>
+        <div className="hud-zone">ZONE: <span>{theme === "dark" ? "NIGHT OPS" : "MISSION CONTROL"}</span></div>
+      </aside>
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="*" element={<NoActivePage />} />
