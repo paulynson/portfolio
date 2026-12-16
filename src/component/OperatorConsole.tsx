@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import projects, { type PortfolioProject } from "./Projects";
+import GameCharacter from "./GameCharacter";
 
 type Screen = "OPERATIONS" | "PROFILE" | "LOADOUT" | "UPLINK";
 const screens: Screen[] = ["OPERATIONS", "PROFILE", "LOADOUT", "UPLINK"];
@@ -19,11 +20,10 @@ export default function OperatorConsole() {
   const [careerEntry, setCareerEntry] = useState<string[] | null>(null);
   const visible = useMemo(() => module ? projects.filter((project) => project.tools.includes(module)) : projects, [module]);
   return <main className="operator-shell">
-    <header className="operator-header"><a href="#top" className="operator-logo">P_ABAKADA.OS</a><div className="operator-topnav">{screens.map((item) => <button key={item} aria-label={item} onClick={() => { setScreen(item); setMission(null); }} className={screen === item ? "active" : ""}>{item === "OPERATIONS" ? "OPS" : item === "PROFILE" ? "PRO" : item === "LOADOUT" ? "KIT" : "UPLINK"}</button>)}</div><div className="operator-online"><span>● ONLINE</span></div></header>
+    <header className="operator-header"><a href="#top" className="operator-logo">P_ABAKADA.OS</a><div className="operator-topnav">{screens.map((item) => <button key={item} aria-label={item} onClick={() => { setScreen(item); setMission(null); }} className={screen === item ? "active" : ""}>{item === "OPERATIONS" ? "OPS" : item === "PROFILE" ? "PRO" : item === "LOADOUT" ? "KIT" : "UPLINK"}</button>)}</div><GameCharacter /><div className="operator-online"><span>● ONLINE</span></div></header>
     <section className="operator-frame" id="top">
       <nav aria-label="Console screens" className="operator-nav">{screens.map((item, index) => <button key={item} onClick={() => { setScreen(item); setMission(null); }} className={screen === item ? "active" : ""}><small>0{index + 1}</small>{item}</button>)}</nav>
       <div className="operator-status">ACTIVE_SCREEN: {screen} <span>← → NAVIGATE · ENTER SELECT · ESC BACK</span></div>
-      <div className="operator-companion" aria-label="Animated operator guide"><div className="companion-antenna" /><div className="companion-head"><i /><i /></div><div className="companion-body" /><small>GUIDE_P-01</small></div>
       {screen === "OPERATIONS" && <section className="operator-screen">
         <div className="screen-title"><small>NETWORK MAP // DEPLOYABLE OPERATIONS</small><h1>MISSION SELECT</h1><p>Select an operation node to inspect its engineering dossier.</p></div>
         <div className="module-strip">{modules.map((item) => <button key={item} onClick={() => setModule(module === item ? null : item)} className={module === item ? "active" : ""}>{item}</button>)}<button onClick={() => setModule(null)}>RESET</button></div>

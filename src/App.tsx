@@ -46,12 +46,12 @@ function App() {
         <link rel="canonical" href="https://abakadapaul.netlify.app/" />
       </Helmet>
       <div
-        className={`fixed right-0 top-1/2 z-[90] duration-100 dark:bg-slate-700 border-2  rounded-l-xl  ${
-          theme === "light" ? "bg-gray-100" : "bg-gray-800"
+        className={`fixed right-3 top-3 z-[90] rounded-full border border-[#A3F323]/70 shadow-lg duration-200 ${
+          theme === "light" ? "bg-white" : "bg-[#071109]"
         }`}
       >
         <button
-          className={`px-3 py-2 rounded text-sky-600 text-xl font-bold `}
+          className="flex h-9 w-9 items-center justify-center rounded-full text-base text-[#176b24] dark:text-[#A3F323]"
           onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
           aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
           aria-pressed={theme === "dark"}
