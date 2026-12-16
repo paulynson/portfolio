@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { VirtualGrid } from "react-virtual-collection";
 import projects, { type PortfolioProject } from "./Projects";
 import { FaExternalLinkAlt, FaChevronLeft, FaChevronRight, FaTimes, FaInfoCircle } from "react-icons/fa";
 
@@ -75,10 +76,16 @@ const Portfolios = () => {
         </div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:gap-12">
-          {paginated.map((project, index) => (
+        <VirtualGrid
+          data={paginated}
+          minItemWidth="min(100%, 28rem)"
+          gap={0}
+          ariaLabel="Portfolio projects"
+          className="w-full [&>div]:!gap-8 lg:[&>div]:!gap-12"
+          style={{ height: "auto", overflow: "visible" }}
+          keyExtractor={(project) => project.id}
+          renderItem={({ item: project, index }) => (
             <div
-              key={project.id}
               tabIndex={project.link === "#" ? 0 : undefined}
               role={project.link === "#" ? "button" : undefined}
               onKeyDown={(event) => {
@@ -161,8 +168,8 @@ const Portfolios = () => {
                 </div>
               </div>
             </div>
-          ))}
-        </div>
+          )}
+        />
 
         {selectedProject && (
           <div
