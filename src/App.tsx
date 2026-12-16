@@ -46,12 +46,12 @@ function App() {
         <link rel="canonical" href="https://abakadapaul.netlify.app/" />
       </Helmet>
       <div
-        className={`fixed right-3 top-3 z-[90] rounded-full border border-[#A3F323]/70 shadow-lg duration-200 ${
+        className={`fixed right-2 top-3 z-[90] scale-75 origin-top-right rounded-full border border-current/30 opacity-65 hover:opacity-100 duration-200 ${
           theme === "light" ? "bg-white" : "bg-[#071109]"
         }`}
       >
         <button
-          className="flex h-9 w-9 items-center justify-center rounded-full text-base text-[#176b24] dark:text-[#A3F323]"
+          className="flex h-9 w-9 items-center justify-center rounded-full text-[10px] text-[#176b24] dark:text-[#A3F323]"
           onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
           aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
           aria-pressed={theme === "dark"}
@@ -62,9 +62,21 @@ function App() {
       <div id="cursor-glow" aria-hidden="true" className="cursor-glow" />
       <div id="cursor-reticle" aria-hidden="true" className="cursor-reticle" />
       <aside className="mission-hud" aria-label="Player status">
-        <div className="hud-player"><span>PLAYER</span><strong>PAUL_ABAKADA</strong></div>
-        <div className="hud-xp"><span>LVL 04</span><div><i /></div><b>XP 4200</b></div>
-        <div className="hud-zone">ZONE: <span>{theme === "dark" ? "NIGHT OPS" : "MISSION CONTROL"}</span></div>
+        <div className="hud-player">
+          <span>PLAYER</span>
+          <strong>PAUL_ABAKADA</strong>
+        </div>
+        <div className="hud-xp">
+          <span>LVL 04</span>
+          <div>
+            <i />
+          </div>
+          <b>XP 4200</b>
+        </div>
+        <div className="hud-zone">
+          ZONE:{" "}
+          <span>{theme === "dark" ? "NIGHT OPS" : "MISSION CONTROL"}</span>
+        </div>
       </aside>
       <Routes>
         <Route path="/" element={<Homepage />} />

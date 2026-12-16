@@ -6,7 +6,7 @@ import type { Group } from "three";
 function CharacterModel({ boost }: { boost: number }) {
   const group = useRef<Group>(null);
   const boostUntil = useRef(0);
-  const { scene, animations } = useGLTF("/images/game_character.glb");
+  const { scene, animations } = useGLTF("/images/game_character.optimized.glb", true);
   const { actions } = useAnimations(animations, group);
   useEffect(() => { Object.values(actions).forEach((action) => action?.reset().fadeIn(.2).play()); return () => Object.values(actions).forEach((action) => action?.fadeOut(.2)); }, [actions, boost]);
   useEffect(() => { if (boost) boostUntil.current = performance.now() + 650; }, [boost]);
@@ -31,9 +31,9 @@ export default function GameCharacter() {
   const activate = () => setBoost((value) => value + 1);
   return <div className="game-character" role="button" tabIndex={0} aria-label="Activate operator guide" onClick={activate} onKeyDown={(event) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); activate(); } }}>
     <Canvas camera={{ position: [0, 0, 4.2], fov: 35 }} dpr={[1, 1.5]} gl={{ alpha: true, antialias: true }}>
-      <ambientLight intensity={1.8} /><directionalLight position={[2, 3, 4]} intensity={2.4} color="#dfffd1" /><pointLight position={[-2, 1, 2]} intensity={8} color="#A3F323" />
+      <ambientLight intensity={1.8} /><directionalLight position={[2, 3, 4]} intensity={2.4} color="#e6fffb" /><pointLight position={[-2, 1, 2]} intensity={8} color="#14b8a6" />
       <Suspense fallback={null}><CharacterModel boost={boost} /></Suspense><OrbitControls enablePan={false} enableZoom={false} autoRotate autoRotateSpeed={1.2} /></Canvas>
   </div>;
 }
 
-useGLTF.preload("/images/game_character.glb");
+useGLTF.preload("/images/game_character.optimized.glb", true);

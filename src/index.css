@@ -136,6 +136,7 @@ html { scroll-padding-top: 6rem; }
 .operator-shell .operator-nav button.active, .operator-shell .operator-nav button:hover, .operator-shell .module-strip button.active, .operator-shell .module-strip button:hover, .operator-shell .operation-node:hover, .operator-shell .career-xp > button:hover, .operator-shell .operator-topnav button.active, .operator-shell .operator-topnav button:hover { color: #061109 !important; }
 .operator-shell .operator-nav button.active *, .operator-shell .operator-nav button:hover *, .operator-shell .module-strip button.active *, .operator-shell .module-strip button:hover *, .operator-shell .operation-node:hover *, .operator-shell .career-xp > button:hover *, .operator-shell .operator-topnav button.active *, .operator-shell .operator-topnav button:hover * { color: #061109 !important; }
 .operator-shell .modal-confirm { color: #061109 !important; background: #A3F323 !important; border: 1px solid #d9ffd1; text-shadow: none; }
+.recruiter-brief { display: grid; grid-template-columns: 1.2fr .8fr; gap: 1.25rem; margin: 1.5rem 0; padding: 1rem; border: 2px solid #A3F323; background: linear-gradient(110deg, rgba(163,243,35,.15), rgba(163,243,35,.03)); }.recruiter-brief small { color: #A3F323; font-weight: 800; font-size: .65rem; letter-spacing: .14em; }.recruiter-brief h2 { margin: .4rem 0; font-size: 1.25rem; }.recruiter-brief p { margin: 0; line-height: 1.5; }.recruiter-actions { display: grid; gap: .5rem; align-content: center; }.recruiter-actions button,.recruiter-actions a { display: block; padding: .7rem; border: 1px solid #A3F323; color: #061109; background: #A3F323; font: 800 .7rem ui-monospace,monospace; letter-spacing: .06em; text-align: center; }.recruiter-actions a:last-child { color: #A3F323; background: transparent; }.dark .recruiter-brief p { color: #d7e4d5; }.dark .recruiter-actions a:last-child { color: #A3F323; }html:not(.dark) .recruiter-brief { border-color: #237a2d; background: #e8f8e4; }html:not(.dark) .recruiter-brief small { color: #176b24; }html:not(.dark) .recruiter-actions button,html:not(.dark) .recruiter-actions a { background: #176b24; border-color: #176b24; color: #fff; }html:not(.dark) .recruiter-actions a:last-child { background: #fff; color: #176b24; }@media(max-width:640px){.recruiter-brief{grid-template-columns:1fr}.recruiter-actions{grid-template-columns:1fr}.recruiter-actions button,.recruiter-actions a{padding:.8rem}}
 .loadout-summary { display: grid; grid-template-columns: repeat(3,1fr); gap: .75rem; margin: 1.5rem 0; }.loadout-summary div { padding: .85rem; border-left: 2px solid #A3F323; background: rgba(163,243,35,.07); }.loadout-summary small,.loadout-summary span { display:block; }.loadout-summary small { color:#A3F323; font-weight:700; font-size:.65rem; letter-spacing:.1em; }.loadout-summary span { margin-top:.45rem; font-size:.78rem; line-height:1.5; }.loadout-grid p { margin:0 0 1.2rem; font-size:.78rem; line-height:1.5; opacity:.8; }.loadout-grid span { margin-top:auto; }@media(max-width:640px){.loadout-summary{grid-template-columns:1fr}}
 .profile-intro { margin: 1.25rem 0; padding: 1rem; border: 1px solid rgba(163,243,35,.35); border-left: 3px solid #A3F323; }.profile-intro > span,.profile-grid em { color:#A3F323; font-size:.65rem; font-style:normal; font-weight:700; letter-spacing:.1em; }.profile-intro p { max-width:48rem; line-height:1.6; }.profile-intro div { display:flex; flex-wrap:wrap; gap:.5rem 1rem; font-size:.7rem; opacity:.8; }.profile-grid em { display:block; margin-top:1rem; }
 .career-xp { margin-top: 2rem; border-left: 2px solid #A3F323; padding-left: 1rem; }.career-xp > small { color: #A3F323; font-weight: 700; letter-spacing: .12em; }.career-xp article { display: grid; grid-template-columns: 6rem 1fr auto; gap: 1rem; align-items: center; margin-top: .75rem; padding: 1rem; border: 1px solid rgba(163,243,35,.3); background: rgba(163,243,35,.05); }.career-xp article > b, .career-xp i { color: #A3F323; font-size: .72rem; font-style: normal; }.career-xp strong, .career-xp span { display: block; }.career-xp span { margin-top: .3rem; opacity: .72; font-size: .8rem; }@media(max-width:640px){.career-xp article{grid-template-columns:1fr;gap:.4rem}.career-xp i{display:none}}
@@ -157,6 +158,73 @@ html:not(.dark) .operation-node, html:not(.dark) .profile-grid article, html:not
 html:not(.dark) .operation-node:hover, html:not(.dark) .career-xp > button:hover { background: #a3f323; color: #061109; }
 html:not(.dark) .loadout-summary div { color: #102914; background: #e7f5e4; }
 @media(max-width:640px){.operator-online{margin-right:3rem}}
+
+/* Daylight mode: slate surfaces and teal actions meet contrast requirements. */
+html:not(.dark) .operator-shell { color: #172033; background: #eef3f8; }
+html:not(.dark) .operator-header { color: #f8fafc; background: #172033; border-bottom-color: #0f766e; }
+html:not(.dark) .operator-frame { color: #172033; background: #ffffff; border-color: #94a3b8; box-shadow: 0 0 0 4px #dbe5ef, 0 0 50px rgba(15,23,42,.12); }
+html:not(.dark) .operator-logo, html:not(.dark) .operator-header span { color: #5eead4; }
+html:not(.dark) .operator-topnav button { color: #e2e8f0; }
+html:not(.dark) .operator-topnav button.active, html:not(.dark) .operator-topnav button:hover { color: #ffffff !important; background: #0f766e; }
+html:not(.dark) .operator-status { color: #0f3f3a; background: #d9f4ef; }
+html:not(.dark) .screen-title small, html:not(.dark) .operation-node i, html:not(.dark) .operation-node span, html:not(.dark) .profile-grid small, html:not(.dark) .loadout-grid i, html:not(.dark) .loadout-grid span, html:not(.dark) .career-xp > small, html:not(.dark) .career-xp > button > b, html:not(.dark) .career-xp > button > i, html:not(.dark) .profile-intro > span, html:not(.dark) .profile-grid em { color: #0f766e; }
+html:not(.dark) .screen-title p, html:not(.dark) .profile-grid p, html:not(.dark) .profile-intro p, html:not(.dark) .career-xp span, html:not(.dark) .career-xp p, html:not(.dark) .loadout-grid p { color: #334155; }
+html:not(.dark) .operation-node, html:not(.dark) .profile-grid article, html:not(.dark) .loadout-grid button, html:not(.dark) .career-xp > button, html:not(.dark) .profile-intro { color: #172033; background: #ffffff; border-color: #94a3b8; }
+html:not(.dark) .operation-node:hover, html:not(.dark) .career-xp > button:hover { color: #ffffff !important; background: #0f766e; border-color: #0f766e; }
+html:not(.dark) .operation-node:hover *, html:not(.dark) .career-xp > button:hover * { color: #ffffff !important; }
+html:not(.dark) .loadout-summary div { color: #172033; background: #e8f7f4; border-left-color: #0f766e; }
+html:not(.dark) .loadout-summary small { color: #0f766e; }
+html:not(.dark) .recruiter-brief { border-color: #0f766e; background: #e8f7f4; }
+html:not(.dark) .recruiter-brief small { color: #0f766e; }
+html:not(.dark) .recruiter-actions button, html:not(.dark) .recruiter-actions a { color: #ffffff; background: #0f766e; border-color: #0f766e; }
+html:not(.dark) .recruiter-actions a:last-child { color: #0f766e; background: #ffffff; }
+
+/* Flat game surfaces only: no gradients in the active Operator Console. */
+.operator-shell { background: #030604 !important; }
+.operation-node { background: #08130a !important; }
+.recruiter-brief { background: #0b1d0e !important; }
+.dark .operator-shell { background: #030604 !important; }
+.dark .operation-node, .dark .profile-grid article, .dark .loadout-grid button { background: #08130a !important; }
+html:not(.dark) .operator-shell { background: #eef3f8 !important; }
+html:not(.dark) .operation-node, html:not(.dark) .profile-grid article, html:not(.dark) .loadout-grid button, html:not(.dark) .career-xp > button, html:not(.dark) .profile-intro { background: #ffffff !important; }
+html:not(.dark) .recruiter-brief { background: #e8f7f4 !important; }
+.loadout-grid button:hover { color: #061109 !important; background: #A3F323 !important; border-color: #A3F323 !important; }.loadout-grid button:hover * { color: #061109 !important; opacity: 1 !important; }
+html:not(.dark) .loadout-grid button:hover { color: #ffffff !important; background: #0f766e !important; border-color: #0f766e !important; }.dark .loadout-grid button:hover { color: #061109 !important; background: #A3F323 !important; border-color: #A3F323 !important; }
+
+/* Light mode uses one cohesive teal palette. */
+html:not(.dark) .operator-nav button.active, html:not(.dark) .operator-nav button:hover, html:not(.dark) .module-strip button.active, html:not(.dark) .module-strip button:hover { color: #ffffff !important; background: #0f766e !important; border-color: #0f766e !important; }
+html:not(.dark) .operator-nav button.active *, html:not(.dark) .operator-nav button:hover *, html:not(.dark) .module-strip button.active *, html:not(.dark) .module-strip button:hover * { color: #ffffff !important; }
+html:not(.dark) .operation-node:hover { color: #ffffff !important; background: #0f766e !important; border-color: #0f766e !important; }
+html:not(.dark) .operation-node:hover * { color: #ffffff !important; opacity: 1 !important; }
+html:not(.dark) .recruiter-brief { border-color: #0f766e !important; }
+html:not(.dark) .cursor-reticle { border-color: #0f766e; background: #0f766e; }
+html:not(.dark) .cursor-reticle::before, html:not(.dark) .cursor-reticle::after { background: #0f766e; }
+
+/* Strict teal-only accents for daylight mode (AA text contrast: #0f766e on white / white on #0f766e). */
+html:not(.dark) .operator-shell { --day-teal: #0f766e; --day-teal-dark: #134e4a; }
+html:not(.dark) .operator-shell .screen-title small, html:not(.dark) .operator-shell .operator-logo, html:not(.dark) .operator-shell .operator-header span, html:not(.dark) .operator-shell .operation-node i, html:not(.dark) .operator-shell .operation-node span, html:not(.dark) .operator-shell .profile-grid small, html:not(.dark) .operator-shell .profile-grid em, html:not(.dark) .operator-shell .loadout-grid i, html:not(.dark) .operator-shell .loadout-grid span, html:not(.dark) .operator-shell .career-xp > small, html:not(.dark) .operator-shell .career-xp > button > b, html:not(.dark) .operator-shell .career-xp > button > i, html:not(.dark) .operator-shell .profile-intro > span, html:not(.dark) .operator-shell .loadout-summary small { color: var(--day-teal) !important; }
+html:not(.dark) .operator-shell .mission-dossier { color: #172033; background: #ffffff; border-color: var(--day-teal); }
+html:not(.dark) .operator-shell .mission-dossier small, html:not(.dark) .operator-shell .mission-dossier b, html:not(.dark) .operator-shell .mission-dossier button { color: var(--day-teal); }
+html:not(.dark) .operator-shell .mission-dossier div { color: #334155; }
+html:not(.dark) .operator-shell .mission-dossier a, html:not(.dark) .operator-shell .modal-confirm { color: #ffffff !important; background: var(--day-teal) !important; border-color: var(--day-teal) !important; }
+html:not(.dark) .operator-shell .recruiter-actions button, html:not(.dark) .operator-shell .recruiter-actions a { color: #ffffff !important; background: var(--day-teal) !important; border-color: var(--day-teal) !important; }
+html:not(.dark) .operator-shell .recruiter-actions a:last-child { color: var(--day-teal) !important; background: #ffffff !important; }
+.dossier-image { display: block; width: 100%; max-height: 300px; margin: 1.25rem 0; border: 1px solid currentColor; object-fit: cover; object-position: top; }.private-link-note { color: #94a3b8; font-size: .72rem; font-weight: 700; letter-spacing: .08em; }
+/* Every daylight interactive state uses the same teal surface before switching to white text. */
+html:not(.dark) .operator-shell .career-xp > button:hover, html:not(.dark) .operator-shell .loadout-grid button:hover, html:not(.dark) .operator-shell .operation-node:hover { color: #ffffff !important; background: var(--day-teal) !important; border-color: var(--day-teal) !important; }
+html:not(.dark) .operator-shell .career-xp > button:hover *, html:not(.dark) .operator-shell .loadout-grid button:hover *, html:not(.dark) .operator-shell .operation-node:hover * { color: #ffffff !important; opacity: 1 !important; }
+/* Dark-mode interactive surfaces: never pair dark text with the dark resting card. */
+.dark .operator-shell .operation-node:hover, .dark .operator-shell .career-xp > button:hover, .dark .operator-shell .loadout-grid button:hover, .dark .operator-shell .operator-nav button.active, .dark .operator-shell .operator-nav button:hover, .dark .operator-shell .module-strip button.active, .dark .operator-shell .module-strip button:hover { color: #f3fff6 !important; background: #123d29 !important; border-color: #5fbf82 !important; }
+.dark .operator-shell .operation-node:hover *, .dark .operator-shell .career-xp > button:hover *, .dark .operator-shell .loadout-grid button:hover *, .dark .operator-shell .operator-nav button.active *, .dark .operator-shell .operator-nav button:hover *, .dark .operator-shell .module-strip button.active *, .dark .operator-shell .module-strip button:hover * { color: #f3fff6 !important; opacity: 1 !important; }
+
+html:not(.dark) .footer { color: #173b35; background: #f8fafc; border-top-color: #0f766e; }
+html:not(.dark) .footer::before { color: #0f766e; }
+html:not(.dark) .footer .text-gray-800, html:not(.dark) .footer .text-gray-800:hover { color: #173b35; }
+html:not(.dark) .footer a { color: #0f766e; border: 1px solid #c7e6df; background: #ffffff; }
+html:not(.dark) .footer a:hover { color: #ffffff; background: #0f766e; border-color: #0f766e; }
+html:not(.dark) .operator-shell .uplink-button { color: #ffffff; background: var(--day-teal); border-color: var(--day-teal); }
+html:not(.dark) .operator-shell .uplink-button.ghost { color: var(--day-teal); background: #ffffff; border-color: var(--day-teal); }
+@media(max-width:640px){.uplink-screen .uplink-button{margin-right:auto;margin-left:auto;text-align:center}.uplink-screen .screen-title{text-align:center}.uplink-screen .screen-title p{margin-right:auto;margin-left:auto}}
 
 /* Cursor-responsive progressive enhancements. */
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
