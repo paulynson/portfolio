@@ -217,11 +217,29 @@ html:not(.dark) .operator-shell .career-xp > button:hover *, html:not(.dark) .op
 .dark .operator-shell .operation-node:hover, .dark .operator-shell .career-xp > button:hover, .dark .operator-shell .loadout-grid button:hover, .dark .operator-shell .operator-nav button.active, .dark .operator-shell .operator-nav button:hover, .dark .operator-shell .module-strip button.active, .dark .operator-shell .module-strip button:hover { color: #f3fff6 !important; background: #123d29 !important; border-color: #5fbf82 !important; }
 .dark .operator-shell .operation-node:hover *, .dark .operator-shell .career-xp > button:hover *, .dark .operator-shell .loadout-grid button:hover *, .dark .operator-shell .operator-nav button.active *, .dark .operator-shell .operator-nav button:hover *, .dark .operator-shell .module-strip button.active *, .dark .operator-shell .module-strip button:hover * { color: #f3fff6 !important; opacity: 1 !important; }
 
-html:not(.dark) .footer { color: #173b35; background: #f8fafc; border-top-color: #0f766e; }
+html:not(.dark) .footer { color: #173b35; background: #e8f4f1; border-top: 1px solid #0f766e; }
 html:not(.dark) .footer::before { color: #0f766e; }
 html:not(.dark) .footer .text-gray-800, html:not(.dark) .footer .text-gray-800:hover { color: #173b35; }
 html:not(.dark) .footer a { color: #0f766e; border: 1px solid #c7e6df; background: #ffffff; }
 html:not(.dark) .footer a:hover { color: #ffffff; background: #0f766e; border-color: #0f766e; }
+html:not(.dark) .footer a svg { color: #0f766e !important; }
+html:not(.dark) .footer a:hover svg { color: #ffffff !important; }
+
+/* Recruiter-facing evidence within the project and experience detail panels. */
+.dossier-section { margin-top: 1.5rem; }
+.mission-dossier .dossier-section > b { display: block; margin-bottom: .35rem; font-size: .72rem; letter-spacing: .1em; }
+.mission-dossier .dossier-section p { margin: 0; }
+.dossier-list { display: grid; gap: .55rem; margin: .7rem 0 0; padding-left: 1.25rem; line-height: 1.55; }
+.dossier-list li::marker { color: currentColor; }
+.operator-topnav button { min-height: 2rem; }
+@media (max-width: 640px) { .operator-topnav button { font-size: 8px; } .dossier-list { padding-left: 1.1rem; } }
+
+/* Keep the fixed player HUD in the same palette as the selected theme. */
+html:not(.dark) .mission-hud { color: #173b35; background: #e8f4f1; border-color: #0f766e; box-shadow: 0 0 18px rgba(15, 118, 110, .18); }
+html:not(.dark) .hud-player, html:not(.dark) .hud-zone span { color: #0f766e; }
+html:not(.dark) .hud-xp div { background: #b9ddd6; }
+html:not(.dark) .hud-xp i { background: #0f766e; box-shadow: none; }
+html:not(.dark) .hud-zone { color: #47675f; border-top-color: #8fc9bf; }
 html:not(.dark) .operator-shell .uplink-button { color: #ffffff; background: var(--day-teal); border-color: var(--day-teal); }
 html:not(.dark) .operator-shell .uplink-button.ghost { color: var(--day-teal); background: #ffffff; border-color: var(--day-teal); }
 @media(max-width:640px){.uplink-screen .uplink-button{margin-right:auto;margin-left:auto;text-align:center}.uplink-screen .screen-title{text-align:center}.uplink-screen .screen-title p{margin-right:auto;margin-left:auto}}

@@ -43,7 +43,7 @@ function App() {
         <title>
           Paul Abakada | Senior Frontend Engineer | React, Next.js, TypeScript
         </title>
-        <link rel="canonical" href="https://abakadapaul.netlify.app/" />
+        <link rel="canonical" href="https://abakadapaul.site/" />
       </Helmet>
       <div
         className={`fixed right-2 top-3 z-[90] scale-75 origin-top-right rounded-full border border-current/30 opacity-65 hover:opacity-100 duration-200 ${
